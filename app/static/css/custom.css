@@ -1,0 +1,4 @@
+/* Example custom style */
+.table-striped tbody tr.selected {
+    background-color: #d7f0fa;
+}

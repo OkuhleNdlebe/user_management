@@ -1,0 +1,12 @@
+<tr data-user-id="{{ user.id }}">
+    <td>{{ user.username }}</td>
+    <td>{{ user.full_name }}</td>
+    <td>{{ user.email }}</td>
+    <td>{{ user.created_at.strftime('%Y-%m-%d') }}</td>
+    <td>
+        <button class="btn btn-sm btn-warning edit-user-btn" data-user-id="{{ user.id }}">Edit</button>
+        <form action="{{ url_for('users.delete_user', user_id=user.id) }}" method="post" data-ajax="delete" style="display:inline;">
+            <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+        </form>
+    </td>
+</tr>
